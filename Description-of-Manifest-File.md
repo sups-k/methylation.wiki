@@ -65,6 +65,7 @@ This file contains the entire BeadChip array design for the 450k machine. Inform
 
 ## Probe Address, Sequence, and Color
 A single **Type I** probe detects a single CpG region in both, methylated and unmethylated DNA, **using different probes**. For example, probe sequence A detects methylated DNA and probe sequence B detects unmethylated DNA. The single-base extension of the probe can incorporate either a green or a red base. Thus, in order to know which color represents the methylated probe, the color information is given in the _Color_Channel_ column.
+
 A single **Type II** probe detects a single CpG region in methylated and unmethylated DNA using a single probe. Thus for this probe type, there is a single probe sequence (AlleleA_ProbeSeq) and a single probe address (AddressA_ID). The methylation state of the DNA is identified by the color of the base that extends the probe.
 
     * Green = methylated DNA
