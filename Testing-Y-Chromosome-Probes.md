@@ -1,5 +1,5 @@
 # Testing Y Chromosome Probes
-In the methylation data for females, signals from Y chromosome probes are detected. To remove these, an appropriate detection p-value is selected (refer pipeline.R, line ). However, to check whether there are any Y chromosome probes homologous to the X chromosome, we have BLASTed the Y chromosome probe sequences with the X chromosome sequence from HG19 (NCBI Accession ID CM000685.1).
+In the methylation data for females, signals from Y chromosome probes are detected. To remove these, an appropriate detection p-value is selected (refer pipeline.R, line 44). However, to check whether there are any Y chromosome probes homologous to the X chromosome, we have BLASTed the Y chromosome probe sequences with the X chromosome sequence from HG19 (NCBI Accession ID CM000685.1).
 
 ## The results show zero hits.
 
