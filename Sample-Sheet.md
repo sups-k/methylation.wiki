@@ -1,7 +1,3 @@
-Welcome to the methylation wiki!
-
-I am creating a pipeline to analyse Illumina Human Methylation 450k data.
-
 ## Steps to follow before running the pipeline:
 1. Download the raw IDAT files from GEO.
 2. Make sure that the `Sample_Sheet.csv` file is also downloaded.
