@@ -12,7 +12,7 @@ I am creating a pipeline to analyse Illumina Human Methylation 450k data.
 ### Sample IDAT file name: GSM1052071_5730053055_R01C01_Grn.idat
 
 ## Steps to create the Sample_Sheet.csv file:
-1. These headers are **required**:
+1. These headers are **required** and **should be written with the exact same spellings**:
     * Sample_Name - Name of the patient - First string in the file name
     * Sample_Group - RA or Healthy
     * Sentrix_ID - 10 digit number - Second string in the file name
