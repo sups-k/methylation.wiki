@@ -65,10 +65,10 @@ An offset of 100 is added in calculating the M-value as per recent literature.
 
 ### Hierarchical Clustering
 
-This is another method to see how the samples cluster. Ideally, there should be 2 main clusters of RA and healthy samples. First, a distance matrix for the M-values is computed using the Eucledian distance measure. The function used is `dist()`. After that, the function `hclust()` performs a hierarchical cluster analysis using the distance matrix for the 'n' objects being clustered. Initially, each object is assigned to its own cluster and then the algorithm proceeds iteratively, at each stage joining the two most similar clusters, continuing until there is just a single cluster. At each stage, distances between clusters are recomputed by the Lance–Williams dissimilarity update formula according to the particular clustering method being used. We have used the _complete linkage method_ which finds similar clusters.
+This is another method to see how the samples cluster. Ideally, there should be 2 main clusters of RA and healthy samples. First, a distance matrix for the M-values is computed using the Eucledian distance measure. The function used is `dist()`. After that, the function `hclust()` performs a hierarchical cluster analysis using the distance matrix for the 'n' objects being clustered. Initially, each object is assigned to its own cluster and then the algorithm proceeds iteratively, at each stage joining the two most similar clusters, continuing until there is just a single cluster. At each stage, distances between clusters are recomputed by the **Lance–Williams dissimilarity update formula** according to the particular clustering method being used. We have used the _complete linkage method_ which finds similar clusters.
 
-The Lance-Williams formula specifies how dissimilarities are computed when clusters are agglomerated (equation (32) in K&R(1990), p.237). If clusters C1 and C2 are agglomerated into a new cluster, the dissimilarity between their union and another cluster Q is given by
+The **Lance-Williams formula** specifies how dissimilarities are computed when clusters are agglomerated (equation (32) in K&R(1990), p.237). If clusters C1 and C2 are agglomerated into a new cluster, the dissimilarity between their union and another cluster Q is given by
 
-D((C1 ∪ C2) , Q) = α1 * D(C1, Q) + α2 * D(C2, Q) + β * D(C1,C2) + γ * |D(C1, Q) - D(C2, Q)|,
+**D((C1 ∪ C2) , Q) = α1 * D(C1, Q) + α2 * D(C2, Q) + β * D(C1,C2) + γ * |D(C1, Q) - D(C2, Q)|,**
 
 where the four coefficients (α1, α2, β, γ) are specified by a vector of length 4.
